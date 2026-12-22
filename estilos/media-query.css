@@ -1,7 +1,7 @@
 @charset "UFF-8";
 
 
-@media screen  and (min-width: 868px) and ( max-width:992px) {
+@media screen  and (min-width: 868px) and ( max-width:1092px) {
 
     body{
         background-image: linear-gradient(to top,#1660e0, #5f2c82);
@@ -26,7 +26,7 @@
 
 }
 
-@media screen and (min-width: 992px) {
+@media screen and (min-width: 1092px) {
 
     body{
         background-image: linear-gradient(to bottom,#1660e0, #5f2c82);
