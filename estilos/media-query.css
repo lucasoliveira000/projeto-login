@@ -1,14 +1,14 @@
 @charset "UFF-8";
 
 
-@media screen  and (min-width: 768px) and ( max-width:992px) {
+@media screen  and (min-width: 868px) and ( max-width:992px) {
 
     body{
         background-image: linear-gradient(to top,#1660e0, #5f2c82);
     }
 
     section#login{
-        width: 90vh;
+        width: 80vh;
     }
     
     section#login > div#imagem{
